@@ -457,6 +457,13 @@ button:active{transform:scale(.97)}
 .sp-t .l2 span{animation-delay:calc(1s + var(--i)*.08s)}
 .sp-t .l2 .s{color:#d7ff3a}
 .sp-bar{position:absolute;left:0;bottom:0;height:5px;width:100%;background:#d7ff3a;transform:scaleX(0);transform-origin:left;animation:spBar 2.5s .1s cubic-bezier(.6,.05,.3,1) forwards}
+.sp-h{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 9vh);text-align:center;color:#fff;font-family:-apple-system,"Helvetica Neue",Arial,sans-serif}
+.sp-h .a{font-size:clamp(30px,9.4vw,44px);font-weight:800;letter-spacing:.06em;line-height:1.1;white-space:nowrap}
+.sp-h .a span{display:inline-block;opacity:0;transform:translateY(70%);animation:spUp .6s calc(.15s + var(--i)*.06s) cubic-bezier(.2,.8,.2,1) forwards}
+.sp-h i{display:block;height:1px;width:0;background:#fff;margin:12px auto 10px;animation:spHl .9s .55s cubic-bezier(.65,0,.35,1) forwards}
+.sp-h .b{font-size:clamp(11px,3.2vw,14px);font-weight:500;letter-spacing:.32em;text-transform:uppercase;opacity:0;animation:spFade .8s .95s ease-out forwards}
+@keyframes spHl{to{width:min(56vw,240px)}}
+@keyframes spFade{to{opacity:.92}}
 @keyframes spDraw{to{stroke-dashoffset:0}}
 @keyframes spRot{from{transform:rotate(-70deg) scale(.6)}to{transform:none}}
 @keyframes spFill{from{opacity:0;transform:scale(.7)}60%{opacity:1;transform:scale(1.08)}to{opacity:1;transform:scale(1)}}
@@ -468,7 +475,7 @@ button:active{transform:scale(.97)}
 </style>
 <style>html,body,button,.nb,#nav *{touch-action:manipulation}</style></head>
 <body data-sec="cal">
-<div id="splash" aria-hidden="true"><div class="sp-glow"></div><svg class="sp-star" viewBox="0 0 100 100"><path class="sp-line" pathLength="1" d="M50.00 12.00 L59.70 38.65 L88.04 39.64 L65.69 57.10 L73.51 84.36 L50.00 68.50 L26.49 84.36 L34.31 57.10 L11.96 39.64 L40.30 38.65Z"/><path class="sp-fill" d="M50.00 12.00 L59.70 38.65 L88.04 39.64 L65.69 57.10 L73.51 84.36 L50.00 68.50 L26.49 84.36 L34.31 57.10 L11.96 39.64 L40.30 38.65Z"/></svg><div class="sp-t"><div class="l1"><span class="" style="--i:0">丸</span><span class="" style="--i:1">く</span><span class="" style="--i:2">な</span><span class="" style="--i:3">る</span><span class="" style="--i:4">な</span><span class="" style="--i:5">、</span></div><div class="l2"><span class="s" style="--i:0">星</span><span class="s" style="--i:1">に</span><span class="s" style="--i:2">な</span><span class="s" style="--i:3">れ</span></div></div><div class="sp-bar"></div></div>
+<div id="splash" aria-hidden="true"><div class="sp-h"><div class="a"><span style="--i:0">F</span><span style="--i:1">u</span><span style="--i:2">y</span><span style="--i:3">a</span><span style="--i:4">’</span><span style="--i:5">s</span></div><i></i><div class="b">schedule management</div></div><div class="sp-glow"></div><svg class="sp-star" viewBox="0 0 100 100"><path class="sp-line" pathLength="1" d="M50.00 12.00 L59.70 38.65 L88.04 39.64 L65.69 57.10 L73.51 84.36 L50.00 68.50 L26.49 84.36 L34.31 57.10 L11.96 39.64 L40.30 38.65Z"/><path class="sp-fill" d="M50.00 12.00 L59.70 38.65 L88.04 39.64 L65.69 57.10 L73.51 84.36 L50.00 68.50 L26.49 84.36 L34.31 57.10 L11.96 39.64 L40.30 38.65Z"/></svg><div class="sp-t"><div class="l1"><span class="" style="--i:0">丸</span><span class="" style="--i:1">く</span><span class="" style="--i:2">な</span><span class="" style="--i:3">る</span><span class="" style="--i:4">な</span><span class="" style="--i:5">、</span></div><div class="l2"><span class="s" style="--i:0">星</span><span class="s" style="--i:1">に</span><span class="s" style="--i:2">な</span><span class="s" style="--i:3">れ</span></div></div><div class="sp-bar"></div></div>
 <script>(function(){var el=document.getElementById('splash');if(!el)return;var done=false;function end(){if(done)return;done=true;el.classList.add('out');setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el)},650)}setTimeout(end,2500);el.addEventListener('click',end)})();</script>
 <div id="bg" aria-hidden="true"></div>
 <header class="top">
